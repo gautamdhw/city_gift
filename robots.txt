@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://citygiftadvertiser.shop/sitemap.xml
+Sitemap: https://citygiftadvertiser.com/sitemap.xml
